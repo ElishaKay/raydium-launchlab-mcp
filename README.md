@@ -13,6 +13,10 @@ An MCP server that enables AI agents to launch, buy, and sell tokens on the Rayd
 - **Sell Token**: Sell tokens back to a Raydium Launchpad pool.
 - **IPFS Integration**: Uploads token images and metadata to IPFS for decentralized storage.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-raydium-launchlab-mcp).
+
 ## Prerequisites
 
 - **Node.js**: Version 18.x or higher.
